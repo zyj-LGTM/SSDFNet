@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this version of the SSDFNet software if you use it in your research."
+type: software
+title: "SSDFNet: Semantic–Spectral Differential Fusion Network for burned-area mapping"
+authors:
+  - name: "SSDFNet contributors"
+version: "0.1.0"
+repository-code: "https://github.com/zyj-LGTM/SSDFNet"
+url: "https://github.com/zyj-LGTM/SSDFNet/tree/v0.1.0"
+license: MIT
