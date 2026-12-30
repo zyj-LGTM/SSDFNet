@@ -1,0 +1,15 @@
+# Paths are relative to this file. Use a different output directory for each run.
+data_root: dataset
+output_dir: runs
+# Divide pixel values by this number. Use 10000 for reflectance stored as scaled integers.
+input_scale: 1
+device: cuda
+seed: 42
+epochs: 100
+batch_size: 8
+patch_size: 256
+patches_per_scene: 4
+learning_rate: 0.0001
+# Overlapping windows for validation and prediction.
+stride: 128
+threshold: 0.5

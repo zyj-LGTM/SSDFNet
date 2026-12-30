@@ -15,3 +15,12 @@ data/
 outputs/
 runs/
 checkpoints/
+dataset/
+demo/
+*.msk
+*.aux.xml
+*.tmp
+*.npz
+*.npy
+*.safetensors
+*.pth.tar
